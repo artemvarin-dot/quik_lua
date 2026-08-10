@@ -1,0 +1,30 @@
+```
+# Lua-specific ignores
+*.luac
+?.lua
+
+# Dependencies
+?.lua~
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE/Editor
+.vscode/
+.idea/
+*.tmp
+```
